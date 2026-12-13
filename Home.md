@@ -56,5 +56,5 @@ Echo did: [Reading the log](Reading-the-log). Still stuck: [Getting help](Gettin
 
 - **Installing a model** step by step: its page, from [Supported Echos](https://github.com/Gamer92000/echo-dot-assist/blob/main/README.md#supported-echos).
 - **Unlocking the Echo** is, for most models, R0rt1z2's work: the model's XDA thread is the place for it, linked from
-  its page. The Echo Dot 5, Dot 4 and Echo 4 are rooted with firebreak instead (their pages).
+  its page. The Echo Dot 5, Dot 4 and Echo 4 are rooted with gamer-firebreak instead (their pages).
 - **What changed**: [the changelog](https://github.com/Gamer92000/echo-dot-assist/blob/main/CHANGELOG.md). **How it is secured**: [security](https://github.com/Gamer92000/echo-dot-assist/blob/main/docs/SECURITY.md).
