@@ -25,6 +25,7 @@ Almost every answer starts with the log: [Reading the log](Reading-the-log).
 | "Home Assistant could not give this Echo its encryption key" | [Home Assistant connection](Home-Assistant-connection#home-assistant-could-not-give-this-echo-its-encryption-key) |
 | The log counts `boot+` seconds; updates or Download from Amazon fail with "not yet valid" | [Home Assistant connection](Home-Assistant-connection#the-clock-is-wrong-certificates-are-not-yet-valid) |
 | Unavailable after the router gave the Echo a new address | [Home Assistant connection](Home-Assistant-connection#unavailable-after-a-new-address) |
+| Unavailable after a restart, the host in Home Assistant is an IPv6 address | [Home Assistant connection](Home-Assistant-connection#unavailable-after-a-restart-with-an-ipv6-address-as-host) |
 | The orange spinner does not stop | [Home Assistant connection](Home-Assistant-connection#the-orange-spinner-does-not-stop) |
 | "Allow the device to perform Home Assistant actions" | [Home Assistant connection](Home-Assistant-connection#allow-the-device-to-perform-home-assistant-actions) |
 | A feature's entities are missing | [In Home Assistant](In-Home-Assistant#a-features-entities-are-missing) |
@@ -81,6 +82,7 @@ Almost every answer starts with the log: [Reading the log](Reading-the-log).
 | The address changed and the settings page is gone | [Network and Wi-Fi](Network-and-Wi-Fi#the-address-changed-and-the-page-is-gone) |
 | The fixed address was not kept | [Network and Wi-Fi](Network-and-Wi-Fi#the-fixed-address-was-not-kept) |
 | The Echo stays on a weak access point | [Network and Wi-Fi](Network-and-Wi-Fi#the-echo-stays-on-a-weak-access-point) |
+| Unavailable for hours, no answer to ping, though the router lists the Echo as connected | [Network and Wi-Fi](Network-and-Wi-Fi#unreachable-for-hours-though-the-router-lists-it-as-connected) |
 | adb over Wi-Fi does not connect | [Advanced](Advanced#adb-connect-is-refused) |
 | Setting up from a phone: the app does not find the Echo | [Setting up from a phone](Setting-up-from-a-phone#the-app-does-not-find-the-echo) |
 
