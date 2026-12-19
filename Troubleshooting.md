@@ -43,6 +43,7 @@ Almost every answer starts with the log: [Reading the log](Reading-the-log).
 | Speech-to-text understands less than it should | [Talking to your Echo](Talking-to-your-Echo#speech-to-text-understands-less-than-it-should) |
 | The request does not end while others talk | [Talking to your Echo](Talking-to-your-Echo#the-request-does-not-end) |
 | "Alexa, stop" does not stop | [Talking to your Echo](Talking-to-your-Echo#alexa-stop-does-not-stop) |
+| Music pauses on a command that was not "stop" | [Talking to your Echo](Talking-to-your-Echo#music-pauses-on-a-command-that-was-not-stop) |
 | The wake sound cuts into short commands | [Sounds](Sounds#the-wake-sound-cuts-into-short-commands) |
 | "Alexa, stop the timer" does not stop the ring | [Timers](Timers#alexa-stop-the-timer-does-not-stop-the-ring) |
 | A timer never rang | [Timers](Timers#a-timer-never-rang) |
