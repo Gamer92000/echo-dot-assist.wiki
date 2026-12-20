@@ -75,7 +75,8 @@ Lines marked *(detail)* are written only while that part's detail is on (above).
 | `pipeline: nothing said` | Home Assistant's speech-to-text found no words |
 | `wake: the word ends -180 ms from Pryon's end ...` *(detail: Requests)* | where the request started after the wake word ([why](Wake-word-end)) |
 | `arbitration: a0dbbafe heard it, score 1791, +233 ms` *(detail: Arbitration)* | another Echo heard the same wake word, and how late its claim came ([Several Echos](Several-Echos#how-long-they-wait)) |
-| `net: cannot resolve ...`, `net: cannot connect to ...` | the Echo could not fetch a reply, announcement or media: [No sound from replies](Music-and-volume#no-sound-from-replies-announcements-or-media) |
+| `net: cannot resolve ...`, `net: cannot connect to ...`, `... IPv4, public: connect: ...` | the Echo could not fetch a reply, announcement or media: [No sound from replies](Music-and-volume#no-sound-from-replies-announcements-or-media) |
+| `media: ...: an address of ... bytes, longer than the 8191 this Echo takes: not fetched` | Home Assistant sent an address too long to fetch: [No sound from replies](Music-and-volume#no-sound-from-replies-announcements-or-media) |
 | `media: ... nothing came for 15 s` | a reply, announcement or media stopped coming in the middle: [A reply plays twice](Music-and-volume#a-reply-plays-twice-or-starts-over) |
 | `... does not check out` | an `https://` certificate was refused: [Home Assistant on HTTPS](Music-and-volume#home-assistant-on-https) |
 | `encryption: key change refused (plaintext connection ...)` | Home Assistant is too old to give the key: [the encryption key](Home-Assistant-connection#home-assistant-could-not-give-this-echo-its-encryption-key) |
