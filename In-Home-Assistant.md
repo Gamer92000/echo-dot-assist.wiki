@@ -126,7 +126,7 @@ Home Assistant icon beside their name there. Among those Home Assistant does not
 | **Timer sound**: Alexa's timer tone, its alarm tone, a beep, or a sound of your own | Voice › Timers | Alexa timer | [Timers](Timers) |
 | **Bluetooth announcements** and **Announcement language** | Music & Bluetooth › Announcements | | [Music from a phone](Music-from-a-phone) |
 | **Music Assistant without pairing**: off, only Sendspin servers paired with the token may play | Music & Bluetooth › Music Assistant | off | [Music and volume](Music-and-volume) |
-| **Speaker gain**, **Music ducking**, **Even volume steps** | Sound | | [Music and volume](Music-and-volume) |
+| **Speaker gain**, **Music ducking**, **Even volume steps**, **Volume button step** | Sound | | [Music and volume](Music-and-volume) |
 | **Check HTTPS certificates** | System › This Echo | on | [Home Assistant on HTTPS](Music-and-volume#home-assistant-on-https) |
 | **Online updates** (the channel) | System › This Echo | off | [Updates](Updates) |
 | **Debug access** (adb over Wi-Fi) | System › When something is wrong | | [adb over Wi-Fi](Advanced#adb-over-wi-fi) |
